@@ -1,6 +1,7 @@
 # thyolocbcc 1.0.1
 
-* Metadata-only release: CITATION.cff and inst/CITATION carry the Zenodo concept DOI and declare the work as a dataset; DESCRIPTION gains a shorter title, keywords and the spatial and temporal coverage; the pkgdown site is configured per the openwashdata standard and deployed from gh-pages; R CMD check runs in CI. The data are unchanged.
+* The archive of v1.0.0 was made before the data were added. This is the first release that carries them.
+* Metadata: CITATION.cff and inst/CITATION carry the Zenodo concept DOI and declare the work as a dataset; DESCRIPTION has a shorter title, keywords and the spatial and temporal coverage.
 
 # thyolocbcc 1.0.0
 
